@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "The Merchant of Venice",
+        "author": "William Shakespeare",
+        "price": 499
+    },
+    {
+        "id": 2,
+        "title": "Hamlet",
+        "author": "William Shakespeare",
+        "price": 399
+    },
+    {
+        "id": 3,
+        "title": "Harry Potter",
+        "author": "JK Rowling",
+        "price": 599
+    },
+    {
+        "id": 4,
+        "title": "Ramayana",
+        "author": "Valmiki",
+        "price": 899.0
+    }
+]
